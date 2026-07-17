@@ -1,7 +1,7 @@
 import { site } from '../data/content'
 
 export const contactInfo = {
-  address: 'Uyanık SokakNo:1 Merkez Eczanesi Üstü, Kemalpaşa, Demircioğlu Cd., 17100 Çanakkale Merkez/Çanakkale MRT PSİKOLOJİ',
+  address: 'Esenler, Özlem Sk. No:11 Kat:1 Daire:2, 17000 Çanakkale Merkez/Çanakkale MRT PSİKOLOJİ',
   instagram: 'https://www.instagram.com/psk.silaydin?igsh=djNvbTVtYjA5cjFr',
   detayliBilgi: 'https://share.google/LfOtV1RFrXEbU0j05'
 }
